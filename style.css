@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    font-family: 'Share Tech Mono', monospace;
+}
+
+/* Light Mode Soft Glow Offsets */
+.lab-shadow-green {
+    box-shadow: 4px 4px 0px 0px #00cc52;
+}
+.lab-shadow-pink {
+    box-shadow: 4px 4px 0px 0px #ff0055;
+}
+.lab-shadow-cyan {
+    box-shadow: 4px 4px 0px 0px #0088cc;
+}
+
+/* Technical Blueprints Graph Overlay Paper Background */
+.matrix-grid {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Infinite Pipeline Tape Loop Marquee */
+@keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+    animation: marquee 16s linear infinite;
+}
+
+/* Text selections are set to high visibility inverted mode */
+::selection {
+    background: #ff0055;
+    color: white;
+}
